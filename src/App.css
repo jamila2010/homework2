@@ -1,0 +1,56 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.App{
+  background: #000;
+  width: 100vw;
+  height: 100vh;
+  padding-top: 50px;
+  font-family: sans-serif;
+}
+.App-header {
+  background-color: #1F1F1F;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  width: 384px;
+  height: 611px;
+  padding: 40px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 12px;
+}
+h1{
+  font-size: 24px;
+  font-weight: 600;
+}
+h3{
+  font-size: 14px;
+  font-weight: 700;
+  color: #C4F82A;
+}
+p{
+  font-size: 14px;
+}
+button{
+  width: 304px;
+  height: 45px;
+background: #333333;
+border-radius: 8px;
+margin-top: 10px;
+font-size: 14px;
+font-weight: 700;
+color: white;
+border: none;
+&:hover{
+  color: black;
+  background: #C4F82A;
+}
+}
+a{
+  text-decoration: none;
+}
